@@ -60,7 +60,7 @@ export interface ResumeData {
 const resume: ResumeData = {
   name: 'Neilson Flemming',
   role: 'Principal Technical Architect',
-  email: 'NeilsonFlemming@Gmail.com',
+  email: 'neilsonflemming@gmail.com',
   tagline:
     '16+ years architecting commerce technology solutions for enterprise brands.',
 
